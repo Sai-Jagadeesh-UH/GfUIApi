@@ -1,0 +1,17 @@
+[project]
+name = "niceguipractice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "deltalake>=1.4.2",
+    "diskcache>=5.6.3",
+    "dotenv>=0.9.9",
+    "ipykernel>=7.2.0",
+    "nicegui>=3.7.1",
+    "pandas>=3.0.1",
+    "pathlib>=1.0.1",
+    "polars>=1.38.1",
+    "pyarrow>=23.0.1",
+]

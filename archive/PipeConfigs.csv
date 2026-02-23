@@ -1,0 +1,26 @@
+GFPipeID,MetaCode,NoNoticeCode,ParentPipe,PipeCode,PipeName,PointCapCode,SegmentCapCode
+100,AGT,AG,Enbridge,AG,"Algonquin Gas Transmission, LLC",AG,AG
+101,BGS,,Enbridge,BGS,Bobcat Gas Storage,BGS,
+102,,,Enbridge,BIG,"Brazoria Interconnector Gas Pipeline, LLC",,
+103,BSP,,Enbridge,BSP,"Big Sandy Pipeline, LLC",BSP,BSP
+104,EG,,Enbridge,EG,"Egan Hub Storage, LLC",EG,
+105,ET,,Enbridge,ET,"East Tennessee Natural Gas, LLC",ET,ET
+106,GB,,Enbridge,GB,"Garden Banks Gas Pipeline, LLC",GB,GB
+107,,,Enbridge,GPL,"Generation Pipeline, LLC",GPL,
+108,,,Enbridge,MB,"Market Hub Partners, Moss Bluff Facility",,
+109,MCGP,,Enbridge,MCGP,"Mississippi Canyon Gas Pipeline, LLC",MCGP,MCGP
+110,,,Enbridge,MNCA,"Maritimes & Northeast Pipeline, Canada",,
+111,MNUS,,Enbridge,MNUS,"Maritimes & Northeast Pipeline, L.L.C. (U.S.)",MNUS,MNUS
+112,,,Enbridge,MR,"Manta Ray Offshore Gathering Company, L.L.C.",,
+113,NPC,,Enbridge,NPC,"Nautilus Pipeline Company, L.L.C.",NPC,NPC
+114,,,Enbridge,NXCA,"NEXUS Capacity Services, ULC",,
+115,NXUS,,Enbridge,NXUS,"NEXUS Gas Transmission, LLC (U.S.)",NXUS,NXUS
+116,SESH,,Enbridge,SESH,"Southeast Supply Header, LLC",SESH,SESH
+117,SGSC,,Enbridge,SG,Saltville Gas Storage Company L.L.C.,SG,
+118,SR,,Enbridge,SR,"Steckman Ridge, LP",SR,
+119,STT,,Enbridge,STT,"Sabal Trail Transmission, LLC",STT,STT
+120,TE,TE,Enbridge,TE,"Texas Eastern Transmission, LP",TE,TE
+121,TPGS,,Enbridge,TPGS,Tres Palacios Gas Storage LLC,TPGS,
+122,,,Enbridge,VCP,"Valley Crossing Pipeline, LLC",VCP,
+123,,,Enbridge,WE,Westcoast Energy Limited Partnership,,WE
+124,,,Enbridge,WRGS,"Walker Ridge Gathering System, L.L.C.",,
